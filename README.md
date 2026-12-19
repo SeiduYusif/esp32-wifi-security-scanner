@@ -50,8 +50,11 @@ For my cybersecurity final project, I built a small, low-cost Wi-Fi security sca
 
 Each line printed by the scanner shows the network name, signal strength (closer to 0 means closer and stronger), radio channel, and lock rating.
 
-- **Nearby 2.4 GHz networks:** In one scan cycle, the chip picked up **at least 13 nearby networks** (the first seven lines scrolled above my screenshot). Four fully visible networks used **WPA2 (SECURE - Standard)** on channels 1 and 6 with signal strengths between **-74 dBm and -94 dBm** (plus one partially visible WPA2 line at **-72 dBm** on channel 1).
-- **Real high-risk catch:** One nearby smart-home network on **channel 1 at -80 dBm** showed up as **OPEN (HIGH RISK - Unencrypted)**, proving the scanner catches real-world unencrypted devices automatically.
+- **My home network:** Listed at **-62 dBm** on **channel 11** with **WPA2 (SECURE - Standard)** *(name redacted for privacy)*.
+- **Nearby 2.4 GHz networks:** In one scan cycle, the chip picked up **12 networks** total:
+  - **9 networks** using **WPA2 (SECURE - Standard)**, from **-58 dBm to -79 dBm** on channels 1, 6, and 11.
+  - **2 networks** using **WPA3 (VERY SECURE - Modern)**, at **-61 dBm** (channel 1) and **-94 dBm** (channel 9).
+- **Real high-risk catch:** **1 smart-home network** on **channel 1 at -83 dBm** showed up as **OPEN (HIGH RISK - Unencrypted)**, proving the scanner catches real unencrypted devices automatically.
 
 **Main security takeaway:** Keep your Wi-Fi set to **WPA2 or WPA3**, turn off open or WEP access, and double-check smart-home gadgets so they do not leave unlocked setup networks broadcasting.
 
@@ -68,6 +71,10 @@ Each line printed by the scanner shows the network name, signal strength (closer
 ---
 
 ## Photos & Screenshots
+
+<img width="960" height="1153" alt="b" src="https://github.com/user-attachments/assets/446d0a79-9aa4-4653-b743-f1f567387304" />
+<img width="960" height="1153" alt="a" src="https://github.com/user-attachments/assets/4c661a0b-19a1-4fc0-b15e-5874de23bf0a" />
+
 
 ### Hardware Setup
 ![Hardware Setup](images/hardware_setup.jpg)
