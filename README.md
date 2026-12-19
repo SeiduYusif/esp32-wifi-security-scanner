@@ -23,7 +23,7 @@ For my cybersecurity final project, I built a small, low-cost Wi-Fi security sca
 - **Board Package Link:** https://espressif.github.io/arduino-esp32/package_esp32_index.json
 - **Scanner File:** `esp32_wifi_scanner.ino` (included in this repository)
 - **Video Demo (3–5 minutes):** https://youtu.be/qfTO3VZ7D_g
-- **5-Slide Presentation:** [Paste your Google Slides, PowerPoint, or Canva link here]
+- **5-Slide Presentation:** https://docs.google.com/presentation/d/1kZK8mM2M_hupwdIEe6teYFnHVOf-gz_FZhu4L_omQgQ/edit?usp=sharing
 
 ---
 
