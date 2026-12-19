@@ -1,6 +1,6 @@
 # Portable ESP32 Wi-Fi Security Scanner
 
-**By:** Seidu Yusif
+**By:** Seidu Yusif 
 **Class:** CSN150
 **Date:** December 19, 2026
 
